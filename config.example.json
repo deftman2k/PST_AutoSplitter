@@ -1,0 +1,14 @@
+{
+  "source_store_name": "개인 폴더",
+  "source_pst_path": "",
+  "output_dir": "D:/PST_ARCHIVE",
+  "split_mode": "year",
+  "custom_periods": [],
+  "date_field": "received",
+  "action": "copy",
+  "dry_run": true,
+  "include_non_mail_items": false,
+  "skip_empty_folders": false,
+  "max_items_per_run": 0,
+  "log_csv": "D:/PST_ARCHIVE/pst_split_log.csv"
+}

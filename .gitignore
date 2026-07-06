@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Output/
+dist/
+build/
+*.exe
+config.json
+history.db
